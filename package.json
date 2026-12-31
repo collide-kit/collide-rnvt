@@ -101,7 +101,7 @@
     ]
   },
   "dependencies": {
-    "renovate": "^45.44.5"
+    "renovate": "^45.57.0"
   },
   "devDependencies": {
     "@prettier/plugin-oxc": "^0.2.5",
